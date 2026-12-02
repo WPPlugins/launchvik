@@ -1,0 +1,33 @@
+.form-table .launchvik-modes label { display: block; margin-bottom: 10px; }
+.launchvik-modes .description { display: block; margin-left: 24px; }
+.launchvik-inline { display: inline-block; margin: 0 16px 6px 0; }
+.launchvik-colors { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.launchvik-colors .launchvik-color-label { display: block; margin-bottom: 6px; font-weight: 600; line-height: 1.4; }
+.launchvik-colors .wp-picker-container .wp-color-result.button { margin: 0; }
+.launchvik-bg-preview { display: block; width: 240px; max-width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-top: 10px; border-radius: 4px; border: 1px solid #c3c4c7; }
+.launchvik-bg-preview[hidden] { display: none; }
+.launchvik-clear { margin-left: 6px !important; color: #b32d2e; }
+.launchvik-overlay { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.launchvik-overlay input[type=range] { width: 200px; }
+.launchvik-overlay output { min-width: 3em; font-variant-numeric: tabular-nums; }
+.launchvik-new-link { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 16px 0; }
+.launchvik-new-link label { display: flex; flex-direction: column; gap: 4px; }
+.launchvik-links { max-width: 1100px; }
+.launchvik-link-cell { display: flex; gap: 6px; }
+.launchvik-link-cell input { flex: 1; min-width: 220px; font-family: monospace; font-size: 12px; }
+.launchvik-links .launchvik-expired td { opacity: .55; }
+.launchvik-revoke { color: #b32d2e; }
+.launchvik-revoke:hover { color: #a00; }
+.launchvik-scheduled { margin: 8px 0 0; padding: 8px 12px; background: #f0f6fc; border-left: 4px solid #2271b1; display: inline-block; }
+.launchvik-auto { margin-top: 12px; }
+.launchvik-feedback { max-width: 1100px; }
+.launchvik-fb-text { max-width: 420px; white-space: normal; }
+.launchvik-fb-actions { white-space: nowrap; }
+.launchvik-fb-actions form { display: inline; margin-left: 4px; }
+.launchvik-approved { font-weight: 600; color: #008a20; }
+.launchvik-note { color: #50575e; font-style: italic; }
+.launchvik-h2-actions { display: flex; align-items: center; gap: 12px; }
+.launchvik-h2-actions .button { font-weight: 400; }
+.launchvik-custom .CodeMirror { height: 460px; border: 1px solid #c3c4c7; border-radius: 4px; }
+.launchvik-warn { color: #996800; }
+.launchvik-pro-note { margin: 24px 0 8px; padding: 12px 16px; max-width: 760px; background: #f6f7f7; border-left: 4px solid #6366f1; }
